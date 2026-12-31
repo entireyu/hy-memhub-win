@@ -8,6 +8,8 @@
 
 本仓库**只发布预编译的 Windows 安装包与说明文档，不包含源码**。官方项目以 Apache License 2.0 开源，源码、架构与完整文档请见官方仓库。
 
+> **关于界面**：本 Windows 社区版并非简单移植官方原版界面，而是**基于官方原版进行了大幅 UI 重做（社区常说的「魔改」）**：重写了桌面端窗口与侧边栏、引入深色/浅色双主题体系，重新设计了概览、应用接入、记忆库、模型用量、运行状态等页面，并新增了独立的 Windows 桌面托盘弹窗。数据层、本地 Core 与宿主接入能力沿用官方项目。
+
 ---
 
 ## 下载
@@ -61,6 +63,43 @@
   - 本地 Core（冻结的 Python 运行时 + 内置 embedding 模型）与 host-bridge / CLI 的打包
   - 面向中文场景的界面与文案调整
 - 安装包内随附许可文件：`resources/LICENSE`、`resources/NOTICE`、`resources/THIRD_PARTY_NOTICES.md`、`resources/SBOM.spdx.json`
+
+## 界面预览
+
+> 以下截图取自本 Windows 社区构建。界面在官方原版基础上做了大幅重做（魔改），包含深色/浅色两套主题、重新设计的各功能页面与独立托盘弹窗。
+> 截图中的记忆与对话文本均为**演示用示例内容**，不代表任何真实用户数据。
+
+### 深色 / 浅色主题适配
+
+| 深色主题 · 概览 | 浅色主题 · 概览 |
+| --- | --- |
+| ![概览 · 深色主题](docs/screenshots/overview-dark.png) | ![概览 · 浅色主题](docs/screenshots/overview-light.png) |
+
+### 桌面托盘组件
+
+桌面托盘弹窗与主程序共用同一套设计体系与主题：顶部三指标与主窗口概览同源（原始对话 / 当前模式 / 最近更新），下方为实时导入流与最近任务。
+
+| 托盘弹窗 · 深色 | 托盘弹窗 · 浅色 |
+| --- | --- |
+| ![桌面托盘弹窗 · 深色](docs/screenshots/tray-popover-dark.png) | ![桌面托盘弹窗 · 浅色](docs/screenshots/tray-popover-light.png) |
+
+### 应用接入管理
+
+统一管理本机 AI 应用：读取对话、使用记忆权限、使用记忆的应用与数据流向，支持按应用查看详情与单独撤回授权。
+
+![应用接入管理](docs/screenshots/applications-dark.png)
+
+### 记忆库管理
+
+分层记忆视图（L0–L7）与记忆库列表 / 详情双栏布局，支持检索、筛选、来源与情绪标签、纠正与删除。
+
+![记忆库管理](docs/screenshots/memory-library-dark.png)
+
+### 模型用量
+
+按模型统计调用次数、输入/输出 Token 与用量趋势图，支持按时间范围切换。
+
+![模型用量](docs/screenshots/model-usage-dark.png)
 
 ## 已知限制
 
