@@ -1,5 +1,7 @@
 # 更新日志
 
+> 本更新日志目前以中文维护；后续各版本的 Release 发布说明将同时提供中文与 English 两个版本，双语模板见 [RELEASE_NOTES_TEMPLATE.md](RELEASE_NOTES_TEMPLATE.md)。
+
 ## v1.0.8-win.5 — 2026-12-31
 
 - 主内容区圆角面板改为贴边（贴顶 / 右 / 底，仅保留左上角 14px 圆角），去掉多余描边与间隙
