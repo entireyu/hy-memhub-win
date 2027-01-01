@@ -35,7 +35,7 @@ The desktop tray popover shares the same design system and themes as the main ap
 
 ### App Access Management
 
-Manage AI applications on this machine in one place: which apps can read conversations, which apps have permission to use memory, and where the data flows. You can view details per application and revoke authorization for an individual app.
+Manage AI applications on this machine in one place: which apps can read conversations, which apps have permission to use memory, and where the data flows. You can view details per application and revoke authorization for an individual app. Memory-use states use one shared vocabulary: Not connected / Pending approval / Connection error / Disconnected / Connected / Unsupported.
 
 ![App access management](docs/screenshots/applications-dark.png)
 
@@ -47,7 +47,7 @@ A layered memory view (L0–L7) with a two-column library list / detail layout, 
 
 ### Model Usage
 
-Per-model call counts, input/output tokens, and usage trend charts, with a switchable time range.
+Per-model call counts, input/output tokens, and usage trend charts, with a switchable time range; the trend aggregates by 10 minutes (today) / hour (this week) / day (all), and legends show bare model names.
 
 ![Model usage](docs/screenshots/model-usage-dark.png)
 
@@ -69,11 +69,11 @@ Please download the latest version from the [Releases](../../releases) page of t
 
 | Item | Value |
 | --- | --- |
-| Release version | `v1.0.8-win.5` |
+| Release version | `v1.0.8-win.6` |
 | Installer | `MemHub-1.0.8-win-x64-unofficial.exe` |
 | Platform | Windows 10 / 11 x64 |
-| Installer size | approx. 269.8 MB (282,941,009 bytes) |
-| Build date | 2026-12-31 |
+| Installer size | approx. 269.8 MB (282,945,722 bytes) |
+| Build date | 2027-01-01 |
 
 Each Release also provides a `SHA256SUMS.txt`; verify the checksum after downloading and before installing.
 
@@ -95,7 +95,7 @@ Each Release also provides a `SHA256SUMS.txt`; verify the checksum after downloa
    Checksum for the current version:
 
    ```text
-   616c5f5fd722b6e50a17c029aae6f928ab36543cd36be03d4667b6e502a45cae  MemHub-1.0.8-win-x64-unofficial.exe
+   d696f5291713bdd263aaf5a313e44152a61b91d65d5777751dfbb8b497b1f2b1  MemHub-1.0.8-win-x64-unofficial.exe
    ```
 
 3. Double-click to run the setup wizard. The installer lets you choose a custom installation directory and creates desktop shortcuts by default.
@@ -151,10 +151,10 @@ This installer is **not Authenticode code-signed**, so Windows may display "Wind
 
 | Item | Value |
 | --- | --- |
-| Release tag | `v1.0.8-win.5` |
-| Desktop version | `1.0.8-win.5` (release tag injected at build time; shown in the app sidebar and under "Settings → About → Windows desktop version" / 设置 → 关于 → Windows 桌面端版本; the bundled Core version is `1.0.8`) |
-| Adaptation branch commit | `6b08723` (community Windows adaptation branch, not included in the official repository) |
+| Release tag | `v1.0.8-win.6` |
+| Desktop version | `1.0.8-win.6` (release tag injected at build time; shown in the app sidebar and under "Settings → About → Windows desktop version" / 设置 → 关于 → Windows 桌面端版本; the bundled Core version is `1.0.8`) |
+| Adaptation branch commit | `478f703` (community Windows adaptation branch, not included in the official repository) |
 | Build environment | Windows 11 x64 · Electron 44 · NSIS (`assisted` setup wizard) |
-| Build date | 2026-12-31 |
+| Build date | 2027-01-01 |
 
 > The Commit shown under "Settings → About" in the app is the commit ID of the community adaptation branch; it cannot be found in the official GitHub repository, which is expected.

@@ -1,1 +1,1 @@
-616c5f5fd722b6e50a17c029aae6f928ab36543cd36be03d4667b6e502a45cae  MemHub-1.0.8-win-x64-unofficial.exe
+d696f5291713bdd263aaf5a313e44152a61b91d65d5777751dfbb8b497b1f2b1  MemHub-1.0.8-win-x64-unofficial.exe
